@@ -1,0 +1,176 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "0e5989d1e85d708f57b2ad22c0dd7b964be4c302b60ab2a6761cd27ba45ffa48",
+    "stateRoot": "sha256-4f12da10766a1bcf905e7900feb61db40cf8d70671da51251fa2b22c2f551d9e"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_9eaad23de4244bc58ca9ac61",
+    "createdAt": "2026-12-22T16:48:51.241Z",
+    "imageId": "skills",
+    "byteSha256": "0e5989d1e85d708f57b2ad22c0dd7b964be4c302b60ab2a6761cd27ba45ffa48",
+    "stateRoot": "sha256-4f12da10766a1bcf905e7900feb61db40cf8d70671da51251fa2b22c2f551d9e",
+    "query": "ML-DSA-65 signature byte length Dilithium3 c_tilde domain separation",
+    "match": "partial",
+    "hitCount": 5,
+    "durationMs": 48,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-4f12da10766a1bcf905e7900feb61db40cf8d70671da51251fa2b22c2f551d9e",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 5,
+        "textQuery": {
+          "mode": "partial",
+          "terms": [
+            {
+              "text": "ml-dsa-65",
+              "phrase": false
+            },
+            {
+              "text": "signature",
+              "phrase": false
+            },
+            {
+              "text": "byte",
+              "phrase": false
+            },
+            {
+              "text": "length",
+              "phrase": false
+            },
+            {
+              "text": "dilithium3",
+              "phrase": false
+            },
+            {
+              "text": "c_tilde",
+              "phrase": false
+            },
+            {
+              "text": "domain",
+              "phrase": false
+            },
+            {
+              "text": "separation",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-dccef15a42c4487e68e1f2939a2b2201e82cd34085a034a449bd17f23292d770",
+      "hits": [
+        {
+          "objectId": "sha256-af7f119e01cbb52b7dedd7f4d104508c4c6a7a3959bf4fd5399cee3057e27551",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-bdb33d162f399c7586210840fb1755ec95642c8e8025dc2395fd90dbcd83fb67",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2adde955a277e097186b5bbf1fb0d83429e43bf49236c334fd1d08c04d4b5edb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-bf2e163c3c9494c607a366c3702d54617b0a49388d84a231360dee4ef5a9c174",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0e4dabae2ec6d6b56436759df528eef0670bd51cf8c1b64e7e10888bd50891f0",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-3789853cfa44a25a126b158f673f11313e4beedfbe11919b8fb9c3d924f36d8e"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-4f12da10766a1bcf905e7900feb61db40cf8d70671da51251fa2b22c2f551d9e",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-dccef15a42c4487e68e1f2939a2b2201e82cd34085a034a449bd17f23292d770",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-af7f119e01cbb52b7dedd7f4d104508c4c6a7a3959bf4fd5399cee3057e27551",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-bdb33d162f399c7586210840fb1755ec95642c8e8025dc2395fd90dbcd83fb67",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-2adde955a277e097186b5bbf1fb0d83429e43bf49236c334fd1d08c04d4b5edb",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-bf2e163c3c9494c607a366c3702d54617b0a49388d84a231360dee4ef5a9c174",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-0e4dabae2ec6d6b56436759df528eef0670bd51cf8c1b64e7e10888bd50891f0",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-29c9ca51d8edb6feaa0765c1782bdc817d1a31a8f877c23d28f4d6a8f137ab81"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-af7f119e01cbb52b7dedd7f4d104508c4c6a7a3959bf4fd5399cee3057e27551",
+        "start": 0,
+        "end": 1506
+      },
+      {
+        "objectId": "sha256-bdb33d162f399c7586210840fb1755ec95642c8e8025dc2395fd90dbcd83fb67",
+        "start": 0,
+        "end": 268
+      },
+      {
+        "objectId": "sha256-2adde955a277e097186b5bbf1fb0d83429e43bf49236c334fd1d08c04d4b5edb",
+        "start": 0,
+        "end": 744
+      },
+      {
+        "objectId": "sha256-bf2e163c3c9494c607a366c3702d54617b0a49388d84a231360dee4ef5a9c174",
+        "start": 0,
+        "end": 896
+      },
+      {
+        "objectId": "sha256-0e4dabae2ec6d6b56436759df528eef0670bd51cf8c1b64e7e10888bd50891f0",
+        "start": 0,
+        "end": 967
+      }
+    ]
+  }
+}

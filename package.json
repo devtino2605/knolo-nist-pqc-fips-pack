@@ -1,0 +1,18 @@
+{
+  "name": "knolo-nist-pqc-fips-pack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Apache-2.0 Knolo V5 Knowledge Pack for final NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA) standards and draft-to-final migration traps.",
+  "scripts": {
+    "build:pack": "node build.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@knolo/box": "^0.1.4",
+    "@knolo/cli": "^6.2.13",
+    "@knolo/core": "^6.2.7",
+    "@knolo/mcp": "^0.2.6"
+  }
+}
